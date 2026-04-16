@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinayagam – Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f1f5f9);
+    color: #111;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* NAV */
+nav {
+    padding: 20px;
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #7c3aed;
+}
+
+/* HERO */
+.hero {
+    padding: 40px 20px;
+}
+
+.hero-card {
+    background: white;
+    border-radius: 20px;
+    padding: 50px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* TEXT */
+.hero-text h1 {
+    font-size: 42px;
+}
+
+.hero-text span {
+    color: #7c3aed;
+}
+
+.sub {
+    margin-top: 10px;
+    color: #666;
+    font-size: 18px;
+}
+
+.info {
+    margin-top: 15px;
+    color: #777;
+    max-width: 500px;
+}
+
+/* SECTION */
+section {
+    padding: 80px 20px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* PROJECTS */
+.project-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 22px;
+    margin-top: 12px;
+    background: white;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #111;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.project-item:hover {
+    border-color: #7c3aed;
+    color: #7c3aed;
+    transform: translateY(-2px);
+}
+
+/* ABOUT TEXT */
+.text {
+    max-width: 520px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* CONTACT */
+.contact a {
+    display: block;
+    margin-top: 10px;
+    color: #555;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #7c3aed;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="container nav-inner">
+        <h2>Vinayagam</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="container">
+        <div class="hero-card">
+
+            <div class="hero-text">
+                <h1>Hello, I’m <br><span>Vinayagam</span></h1>
+                <p class="sub">Frontend Developer</p>
+
+                <p class="info">
+                    I build responsive and clean websites using HTML, CSS and JavaScript.
+                    I focus on simple UI and good user experience.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ABOUT (Moved First) -->
+<section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+
+        <p class="text">
+            I am a frontend developer from Chennai. I build projects to improve my skills
+            and aim to become a professional web developer.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS (After About) -->
+<section id="projects">
+    <div class="container">
+        <h2>Projects</h2>
+
+         <a class="project-item" href="https://vinayagam7472.github.io/weather/weather.html" target="_blank">
+            <span>Weather Checker</span>
+            <span>↗</span>
+        </a>
+
+        <a class="project-item" href="https://vinayagam7472.github.io/todo/todo/" target="_blank">
+            <span>To-do List</span>
+            <span>↗</span>
+        </a>
+
+         <a class="project-item" href="https://vinayagam7472.github.io/productCard/productcard1" target="_blank">
+            <span>Product Card</span>
+            <span>↗</span>
+        </a>
+
+        <a class="project-item" href="https://vinayagam7472.github.io/QR-code-generator/qrGenerator.html" target="_blank">
+            <span>QR Generator</span>
+            <span>↗</span>
+        </a>
+
+        <a class="project-item" href="https://vinayagam123-project-6b5fa9.gitlab.io/calculator.html" target="_blank">
+            <span>Calculator</span>
+            <span>↗</span>
+        </a>
+        
+         <a class="project-item" href="https://vinayagam7472.github.io/imageslider/imageslider.html" target="_blank">
+            <span>Image slider</span>
+            <span>↗</span>
+        </a>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact</h2>
+
+        <div class="contact">
+            <a href="mailto:vinayagam7472@gmail.com">Email</a>
+            <a href="https://github.com/vinayagam7472" target="_blank">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
